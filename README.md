@@ -44,12 +44,6 @@ This project focuses on house price prediction using deep learning. It demonstra
 8. 以 MAE、RMSE、R² 等指標評估模型表現。
 9. 視覺化預測結果與實際房價差異。
 
-## 履歷描述建議
-
-**房價預測模型開發**
-以 Deep Learning 方法建立房價預測模型，完成資料前處理、特徵工程、模型訓練與迴歸預測評估，熟悉從資料整理到模型驗證的完整機器學習流程。
-**技術：** Python、Pandas、NumPy、Scikit-learn、TensorFlow / Keras、Regression Model
-
 ## 專案價值
 
 本專案可展示機器學習與深度學習在商業預測問題上的應用能力，適合用於資料分析師、機器學習工程師、AI 工程師與金融科技相關職位作品集。
